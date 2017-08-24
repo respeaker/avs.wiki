@@ -11,7 +11,8 @@
 
 软件有内置开发者的client_id和client_secret，可以直接运行`dueros-auth`，登录你的百度账号以获取DuerOS授权，接着运行`alexa`即可用”alexa“关键词唤醒应用，与DuerOS语音交互。
 
-# 更改client_id
+## 更改client_id
+
 如果你想用自己的开发者账号，则去[DuerOS开放平台](http://open.duer.baidu.com/)注册一个开发者账号，在控制台创建一个产品，把client_id，client_secret，dueros-device-id，product_id和host_url填到一个json文件中，比如dueros.json:
 
 ```
