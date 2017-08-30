@@ -28,6 +28,6 @@
 然后运行`dueros-auth -c dueros.json`，即使用你自己的开发者账号信息，获取的授权信息会保存在`~/.avs.json`。
 
 
-注：验证python是否支持ALPN，可以运行`python -c "import ssl; print(ssl.HAS_ALPN)"`
+注：验证python是否支持ALPN，可以运行`python -c "import ssl; print(ssl.HAS_ALPN)"`。 如果使用树莓派，下载最新的基于debian stretch的raspbian即可。
 
 
