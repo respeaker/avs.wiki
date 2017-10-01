@@ -12,7 +12,7 @@ pcm.!default {
 pcm.dmixed {
     type dmix
     slave.pcm "hw:1"
-    ipc_key 1024
+    ipc_key 55555
 }
 ```
 
@@ -28,6 +28,6 @@ pcm.!default {
 pcm.dmixed {
     type dmix
     slave.pcm "hw:0,2"
-    ipc_key 1024
+    ipc_key 55555
 }
 ```
