@@ -1,11 +1,18 @@
 百度DuerOS提供兼容AVS的服务，于是此软件也可以支持DuerOS。
 
 ## 依赖
-
-* gstreamer1.0 gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly
-* python-gi python-gst gir1.2-gstreamer-1.0 
+* pyaudio
+* gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly
+* python-gi python-gst-1.0 gir1.2-gstreamer-1.0 
 * openssl 1.0.2+ and python 2.7.10+ ([因为DuerOS只支持HTTP2 ALPN](http://open.duer.baidu.com/doc/avs-compatible-service/handbook_markdown))
 * respeaker python library (包含依赖pocketsphinx，用于关键词唤醒)
+
+## 安装
+```
+sudo apt-get install gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly \
+python-gi python-gst-1.0 gir1.2-gstreamer-1.0 python-pyaudio
+sudo pip install respeaker pocketsphinx avs
+```
 
 ## 运行
 
@@ -24,6 +31,7 @@
         "client_secret": "z"
  }
 ```
+其中，`dueros-device-id`和`product_id`由你自己设定，用于区分多个设备。
 
 然后运行`dueros-auth -c dueros.json`，即使用你自己的开发者账号信息，获取的授权信息会保存在`~/.avs.json`。
 
