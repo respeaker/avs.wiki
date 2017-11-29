@@ -2,14 +2,14 @@
 
 ## 依赖
 * pyaudio
-* gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly
+* gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly
 * python-gi python-gst-1.0 gir1.2-gstreamer-1.0 
 * openssl 1.0.2+ and python 2.7.10+ ([因为DuerOS只支持HTTP2 ALPN](http://open.duer.baidu.com/doc/avs-compatible-service/handbook_markdown))
 * respeaker python library (包含依赖pocketsphinx，用于关键词唤醒)
 
 ## 安装
 ```
-sudo apt-get install gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly \
+sudo apt-get install gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly \
 python-gi python-gst-1.0 gir1.2-gstreamer-1.0 python-pyaudio
 sudo pip install respeaker pocketsphinx avs
 ```
